@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-catalog-cleaner"
+version = "1.0.0"
+description = "تنظيف كتالوج منتجات عربي: أسعار وتوفر وتكرار، وتجهيز CSV للاستيراد ونص واتساب"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mostafa Fayed" }]
+keywords = ["arabic", "catalog", "csv", "ecommerce", "whatsapp", "products"]
+dependencies = []
+
+[project.scripts]
+catalog-cleaner = "catalog_cleaner.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/mostafaalfayed/arabic-catalog-cleaner"
+
+[tool.setuptools]
+packages = ["catalog_cleaner"]
